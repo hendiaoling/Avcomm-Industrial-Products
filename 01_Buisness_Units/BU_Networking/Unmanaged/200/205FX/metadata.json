@@ -1,0 +1,42 @@
+{
+  "205FX": {
+    "business_unit": "BU_Networking",
+    "product_line": "Unmanaged",
+    "Series": "200",
+    "protocol": ["Ethernet", "Fiber"],
+
+    "ip_rating": "IP41",
+    "interfaces": {
+      "total_ports": 5,
+      "port_combination": "4FE RJ45 + 1FX ST/SC",
+      
+      "ethernet_ports": {
+        "quantity": 4,
+        "speed": "10/100Base-T",
+        "connector": "RJ45"
+      },
+
+      "fiber_ports": {
+        "quantity": 1,
+        "speed": "10/100Base-FX",
+        "connector": "ST/SC",
+        "fiber_type": ["Single-mode", "Multi-mode"],
+        "wavelength_nm": [850, 1310],
+        "max_distance_km": {
+          "single_mode": [20, 40, 60, 80],
+          "multi_mode": [0.55]
+        }
+      }
+    },
+    "power_supply": {
+      "type": "single",
+      "input_voltage": "12V DC - 48V DC",
+      "AMPS": "0.3A @ 24V DC"
+    },
+    
+    "installation": "DIN Rail",
+
+    "path": "01_Business_Units/BU_Networking/Unmanaged/200/205FX/",
+    "latest_version": "v1.0"
+  }
+}

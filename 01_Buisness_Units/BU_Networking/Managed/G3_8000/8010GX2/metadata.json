@@ -1,0 +1,41 @@
+{
+  "8010GX2": {
+    "business_unit": "BU_Networking",
+    "product_line": "Managed",
+    "Series": "G3-8000",
+    "protocol": ["Ethernet", "Fiber"],
+
+    "ip_rating": "IP41",
+    "interfaces": {
+      "total_ports": 10,
+      "port_combination": "8GE RJ45 + 2GE SFP",
+      
+      "ethernet_ports": {
+        "quantity": 8,
+        "speed": "10/100/1000Base-T",
+        "connector": "RJ45"
+      },
+
+      "fiber_ports": {
+        "quantity": 2,
+        "connector": "SFP/LC",
+        "fiber_type": ["Single-mode", "Multi-mode"],
+        "wavelength_nm": [1310, 1550],
+        "max_distance_km": {
+          "single_mode": [20, 40, 60, 80, 100],
+          "multi_mode": [0.55, 2]
+        }
+      }
+    },
+    "power_supply": {
+      "type": "Redundant",
+      "input_voltage": "12V DC - 48V DC",
+      "AMPS": "1.1A @ 24V DC"
+    },
+    
+    "installation": "DIN Rail",
+
+    "path": "01_Business_Units/BU_Networking/Managed/G3_8000/8010GX2/",
+    "latest_version": "v1.0"
+  }
+}

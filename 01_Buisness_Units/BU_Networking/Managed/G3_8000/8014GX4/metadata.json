@@ -1,0 +1,12 @@
+{
+  "8014GX4": {
+    "business_unit": "BU_Networking",
+    "product_line": "Managed",
+    "Series": "G3-8000",
+    "protocol": ["Ethernet", "Fiber"],
+    "voltage": "24V",
+    "ip_rating": "IP41",
+    "path": "01_Business_Units/BU_Networking/Managed/G3_8000/8014GX4/",
+    "latest_version": "v1.0"
+  }
+}
